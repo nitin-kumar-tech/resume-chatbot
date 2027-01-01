@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume chatbot</title>
+  <meta name="description" content="Ask a resume questions. Every answer points to the line it came from.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='5' y='2' width='22' height='28' rx='2' fill='%23fff' stroke='%231d3557' stroke-width='2'/><rect x='9' y='13' width='14' height='6' fill='%23ffd84d'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="chat" aria-label="Chat">
+      <header>
+        <h1 id="chat-title">Ask this resume</h1>
+        <p id="status" role="status">Loading…</p>
+      </header>
+      <div id="log" role="log" aria-live="polite" tabindex="0" aria-label="Conversation"></div>
+      <div id="suggestions" aria-label="Suggested questions"></div>
+      <form id="form">
+        <label for="question" class="hidden">Your question</label>
+        <input id="question" autocomplete="off" maxlength="300" placeholder="Ask a question" required>
+        <button type="submit">Ask</button>
+      </form>
+    </section>
+    <article id="resume" aria-label="Resume"></article>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

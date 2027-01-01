@@ -1,0 +1,122 @@
+{
+  "isSample": false,
+  "name": "Nitin Kumar",
+  "title": "Final-year BTech CSE student",
+  "location": "Kolkata, West Bengal",
+  "summary": "Final-year BTech Computer Science and Engineering student working on AI chatbots, explainable machine learning and IoT.",
+  "availability": "Looking for roles in AI/ML, agentic systems and AI-assisted app testing. Graduating in June 2027.",
+  "contact": {
+    "email": "nitinsangwan090@gmail.com",
+    "github": "https://github.com/nitin-kumar-tech",
+    "linkedin": "https://www.linkedin.com/in/nitin-kumar-72053a2b8/"
+  },
+  "skills": {
+    "Programming": [
+      "Python",
+      "Java",
+      "JavaScript",
+      "Kotlin"
+    ],
+    "AI": [
+      "Machine learning",
+      "AI application development",
+      "Chatbot development",
+      "XAI"
+    ],
+    "IoT": [
+      "Device connection",
+      "MQTT",
+      "InfluxDB",
+      "Grafana"
+    ],
+    "Testing": [
+      "AI-assisted app testing"
+    ],
+    "Spoken languages": [
+      "English",
+      "Hindi"
+    ]
+  },
+  "projects": [
+    {
+      "name": "Credit Card Fraud Detection with XAI",
+      "description": "Compared seven machine learning models on 590,540 card transactions, using later transactions for testing. Chose XGBoost by validation score; it caught 63% of fraud in the test data at 16% precision. SHAP and LIME explain the reasons behind its decisions.",
+      "tech": [
+        "Python",
+        "scikit-learn",
+        "XGBoost",
+        "LightGBM",
+        "SHAP",
+        "LIME"
+      ],
+      "link": ""
+    },
+    {
+      "name": "SME/MSME Business Assistant",
+      "description": "A dashboard for small businesses showing sales, expenses, profit, charts and recommendations. It answers business questions in plain language with a local Llama 3 model.",
+      "tech": [
+        "Python",
+        "Streamlit",
+        "pandas",
+        "Plotly",
+        "Ollama"
+      ],
+      "link": "https://github.com/nitin-kumar-tech/SME_MSME_Business_assistant"
+    },
+    {
+      "name": "Resume Chatbot",
+      "description": "A chatbot that answers questions about a resume using a small AI model running in the visitor's browser. Built with help from AI tools.",
+      "tech": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Transformers.js"
+      ],
+      "link": ""
+    },
+    {
+      "name": "Personal Portfolio Website",
+      "description": "A responsive website presenting my projects, skills and education, with selectable colour themes and a resume download.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": "https://github.com/nitin-kumar-tech/Personal-Portfolio-Website",
+      "questions": [
+        "Have you made a website?",
+        "Do you build websites?"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "AI and IoT Engineer",
+      "company": "KALKI",
+      "period": "Aug 2026 – Present",
+      "points": [
+        "Work in a team on technology for farmers, including a planned sensor network for a 1.5-acre food forest.",
+        "Set up a sensor data pipeline that receives readings over MQTT, stores them in InfluxDB with a Python service and connects to Grafana for dashboards.",
+        "Run the message broker, database and dashboard services with Docker Compose."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BTech, Computer Science and Engineering",
+      "school": "University of Calcutta",
+      "period": "June 2023 – June 2027 (expected)",
+      "details": ""
+    }
+  ],
+  "faq": [
+    {
+      "questions": [
+        "Can you test apps with AI?",
+        "Do you do app testing?",
+        "Do you have QA or software testing skills?"
+      ],
+      "answer": "Yes. AI-assisted app testing is one of the skills on my resume, and one of the kinds of role I am looking for."
+    }
+  ]
+}
