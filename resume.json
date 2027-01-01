@@ -23,6 +23,12 @@
       "Chatbot development",
       "XAI"
     ],
+    "Data and web": [
+      "Data analysis",
+      "pandas",
+      "MySQL",
+      "Django"
+    ],
     "IoT": [
       "Device connection",
       "MQTT",
@@ -49,7 +55,7 @@
         "SHAP",
         "LIME"
       ],
-      "link": ""
+      "link": "https://github.com/nitin-kumar-tech/credit-card-fraud-xai"
     },
     {
       "name": "SME/MSME Business Assistant",
@@ -72,7 +78,7 @@
         "CSS",
         "Transformers.js"
       ],
-      "link": ""
+      "link": "https://github.com/nitin-kumar-tech/resume-chatbot"
     },
     {
       "name": "Personal Portfolio Website",
@@ -117,6 +123,15 @@
         "Do you have QA or software testing skills?"
       ],
       "answer": "Yes. AI-assisted app testing is one of the skills on my resume, and one of the kinds of role I am looking for."
+    },
+    {
+      "questions": [
+        "Do you have any certifications?",
+        "What certificates do you have?",
+        "Have you completed any courses?"
+      ],
+      "answer": "Yes. Introduction to Software Engineering from IBM, issued in July 2026."
     }
+```[cite: 11, 12]
   ]
 }
